@@ -1,1 +1,1 @@
-[!db schema] "https://github.com/TStutsman/slap/blob/readme-images/db_schema.png"
+![db schema](https://github.com/TStutsman/slap/blob/readme-images/db_schema.png)
