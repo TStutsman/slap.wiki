@@ -1,4 +1,4 @@
-MVP's Feature List
+# MVP's Feature List
 
 ### 1. Channels
 Logged-in users can create, view, edit, and delete their channels
