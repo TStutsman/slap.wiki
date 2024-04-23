@@ -58,37 +58,50 @@
 - As a logged in user, I want to be able to view a specific channel and all its messages.
 
   - When I click on the channel:
-I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
-Updating FauxTweets
-As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to FauxTweets I have posted.
-So that I can fix any errors I make in my FauxTweets.
-Deleting FauxTweets
-As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a FauxTweet I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
-2. Comments
-Create Comments
-As a logged in user, I want to be able to post new comments.
-When I'm on the /fauxtweets page:
-I should be able to click on the "create comment" button.
-I can write and submit a new comment on a FauxTweet.
-So that I can share my comments with my friends about that FauxTweet.
-Viewing Comments
-As a logged in or logged out user, I want to be able to view a selection of the most recent comments on a FauxTweet.
-When I'm on the /fauxtweets page:
-I can view the ten most recently posted comments.
-So that I can read and interact with the thoughts and memes of my friends.
-Updating Comments
-As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to comments that I have posted.
-So that I can fix any errors I make in my comments.
-Deleting Comments
-As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a Comment I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+    - I can view the messages of the channel, as well as the pinned messages, and the number of users.
+      - So that I can read and write messages in the channel, find important messages, and see how many people can read my message.
+
+#### Updating Channels
+
+- As a logged in user, I want to be able to edit the channels I created by clicking an edit option in the channel menu.
+  - When I click on the dropdown next to the channel in the menu, and select 'Edit':
+    - An edit channel modal appears where I can edit the description or name of the channel, and submit my changes
+      - So that I can update my channels to reflect changes in topic or context.
+
+#### Deleting Channels
+
+- As a logged in user, I want to be able to delete channels I created by clicking a Delete option in the channel menu dropdown.
+  - When I click the dropdown next to the channel in the menu, and select 'Delete':
+    - I can click "Confirm Delete" in the modal that appears to permanently delete a channel I have created, or "Cancel" to return in case I don't want to delete the channel.
+      - So that when a channel becomes old and vacant, or otherwise needs removed, I can do so.
+
+## 2. Messages
+
+#### Create Messages
+
+- As a logged in user, I want to be able to post new messages.
+  - When I have opened a channel:
+    - I should be able to write in the dialogue box that always exists at the bottom of the right panel.
+    - I can write and submit a new message in a channel.
+      - So that I can communicate to my teammates in the channel about the channel's context.
+
+#### Viewing Messages
+
+- As a logged in or logged out user, I want to be able to view a selection of the most recent messages in a channel.
+  - When I have selected a channel from the channel menu:
+    - I can view the most recent messages, and less recent messages if I scroll upward.
+      - So that I can read and react to the messages from my teammates.
+
+#### Updating Messages
+
+- As a logged in user, I want to be able to edit my messages by clicking an Edit button on my message.
+  - When I have selected the channel my message is in, and scroll to my message:
+    - I can click "Edit" to make permanent changes to messages that I have posted.
+      - So that I can fix any errors I make in my messages.
+
+#### Deleting Messages
+
+- As a logged in user, I want to be able to delete my messages by clicking a Delete button on the message.
+  - When I have selected the channel my message is in, and scroll to my message:
+    - I can click "Delete" on the message and "Confirm Delete" in the modal to permanently delete a message I have posted.
+      - So that when I realize I said something useless or out-of-turn, I can easily remove it.
