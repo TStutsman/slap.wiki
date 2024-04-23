@@ -2,7 +2,7 @@
 
 ## Users
 
-#### Sign Up
+### Sign Up
 
 - As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   - When I'm on the /signup page:
@@ -13,7 +13,7 @@
     - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       - So that I can try again without needing to refill forms I entered valid data into.
 
-#### Log in
+### Log in
 
 - As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   - When I'm on the /login page:
@@ -24,14 +24,14 @@
     - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       - So that I can try again without needing to refill forms I entered valid data into.
 
-#### Demo User
+### Demo User
 
 - As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
   - When I'm on either the /signup or /login pages:
     - I can click on a Demo User button to log me in and allow me access as a normal user.
       - So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-#### Log Out
+### Log Out
 
 - As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   - While on any page of the site:
@@ -40,14 +40,14 @@
 
 ## 1. Channels
 
-#### Create Channels
+### Create Channels
 
 - As a logged in user, I want to be able to create new channels.
   - When I click the '+' button by the 'Channels' heading:
     - I can name, describe, and create a new channel.
       - So that I can have a context for messages between my teammates and I.
 
-#### Viewing Channels
+### Viewing Channels
 
 - As a logged in user, I want to view all the channels I am in.
 
@@ -61,14 +61,14 @@
     - I can view the messages of the channel, as well as the pinned messages, and the number of users.
       - So that I can read and write messages in the channel, find important messages, and see how many people can read my message.
 
-#### Updating Channels
+### Updating Channels
 
 - As a logged in user, I want to be able to edit the channels I created by clicking an edit option in the channel menu.
   - When I click on the dropdown next to the channel in the menu, and select 'Edit':
     - An edit channel modal appears where I can edit the description or name of the channel, and submit my changes
       - So that I can update my channels to reflect changes in topic or context.
 
-#### Deleting Channels
+### Deleting Channels
 
 - As a logged in user, I want to be able to delete channels I created by clicking a Delete option in the channel menu dropdown.
   - When I click the dropdown next to the channel in the menu, and select 'Delete':
@@ -77,7 +77,7 @@
 
 ## 2. Messages
 
-#### Create Messages
+### Create Messages
 
 - As a logged in user, I want to be able to post new messages.
   - When I have opened a channel:
@@ -85,21 +85,21 @@
     - I can write and submit a new message in a channel.
       - So that I can communicate to my teammates in the channel about the channel's context.
 
-#### Viewing Messages
+### Viewing Messages
 
 - As a logged in or logged out user, I want to be able to view a selection of the most recent messages in a channel.
   - When I have selected a channel from the channel menu:
     - I can view the most recent messages, and less recent messages if I scroll upward.
       - So that I can read and react to the messages from my teammates.
 
-#### Updating Messages
+### Updating Messages
 
 - As a logged in user, I want to be able to edit my messages by clicking an Edit button on my message.
   - When I have selected the channel my message is in, and scroll to my message:
     - I can click "Edit" to make permanent changes to messages that I have posted.
       - So that I can fix any errors I make in my messages.
 
-#### Deleting Messages
+### Deleting Messages
 
 - As a logged in user, I want to be able to delete my messages by clicking a Delete button on the message.
   - When I have selected the channel my message is in, and scroll to my message:
