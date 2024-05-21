@@ -105,3 +105,58 @@
   - When I have selected the channel my message is in, and scroll to my message:
     - I can click "Delete" on the message and "Confirm Delete" in the modal to permanently delete a message I have posted.
       - So that when I realize I said something useless or out-of-turn, I can easily remove it.
+
+## 3. Reactions
+
+### Create Reactions
+
+- As a logged in user, I want to be able to react to messages.
+  - When I have opened a channel:
+    - I should be able to see a smiley face button on each message I hover over.
+    - I can click the smiley to reveal a list of emojis I can use to react to a message.
+      - So that I can communicate to my teammates how I feel about their messages.
+
+### Viewing Reactions
+
+- As a logged in user, I want to be able to view all the reactions on each message in a channel.
+  - When I scroll through the messages in a channel:
+    - I can view the reactions of myself and my teammates on each message.
+      - So that I can know how my teammates feel about each message.
+
+### Removing Reactions
+
+- As a logged in user, I want to be able to remove reactions I don't want by clicking the emoji button I want to remove
+  - When I have scrolled to the message with the reaction I want to delete:
+    - I can click the button with the emoji that I want to remove to delete that emoji reaction.
+      - So that when I accidentally react with the wrong emoji, or change my mind, I can take my reaction back.
+
+## 4. Workspace
+
+### Create Workspace
+
+- As a logged in user, I want to be able to create new workspaces for new groups.
+  - When I click on the '+' button on the far left nav bar:
+    - I should be prompted with a modal to create a new workspace.
+    - I can enter in the name of my workspace, and a photo to use as the workspace icon.
+      - So that I can create my new group of channels to separate different atmospheres and parties.
+
+### Viewing Workspaces
+
+- As a logged in user, I want to be able to view all the workspaces I have joined.
+  - When I look on the left-most nav bar, I should be able to see all the workspaces I am currently a part of:
+    - I can click any workspace to enter that workspace and choose from it's channels.
+      - So that I can quickly switch workspaces and channels to get my messages to the right context.
+
+### Editing Workspaces
+
+- As a logged in user, I want to be able to edit workspaces that need a new name or icon
+  - When I right-click on the workspace that I want to change, and select the 'Edit Workspace' option:
+    - I can add my new workspace name and icon into the modal prompt that appears.
+      - So that when the icon or group name changes, I can quickly adjust the workspace without re-creating all my channels
+
+### Deleting Workspaces
+
+- As a logged in user, I want to be able to remove workspaces that I don't need any more
+  - When I right-click on the workspace I would like to delete, and select the 'Delete' option:
+    - I am prompted by a confirmation modal with the option to 'Delete' or 'Cancel'.
+      - So that when a workspace has run its course, and is no longer necessary, I can conveniently remove it from my navbar.
